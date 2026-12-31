@@ -13,7 +13,6 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.47593"><img alt="arXiv 2612.47593" src="https://img.shields.io/badge/arXiv-2612.47593-B33A40?logo=arxiv&amp;logoColor=white"></a>
   <a href="https://arxiv.org/pdf/2612.47593"><img alt="Paper PDF" src="https://img.shields.io/badge/Paper-PDF-36715E"></a>
-  <a href="prompts.jsonl"><img alt="Prompts" src="https://img.shields.io/badge/Prompts-536EA2"></a>
   <a href="#citation"><img alt="BibTeX citation" src="https://img.shields.io/badge/BibTeX-705783?logo=latex&amp;logoColor=white"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-596472"></a>
 </p>
